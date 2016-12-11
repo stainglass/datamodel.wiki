@@ -1,4 +1,4 @@
-# Data Model
+``# Data Model
 
 As always data model is key to storing any application. The choice of database is DynamoDB, mainly because the data entities are limited.
 
@@ -11,6 +11,6 @@ As always data model is key to storing any application. The choice of database i
 For simplicity, we just have one entity that will store registered customers at the kiosk.
 
  
-   {
+`   {`
 
-   }
+   `}`
