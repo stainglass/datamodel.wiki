@@ -5,7 +5,7 @@ As always data model is key to storing any application. The choice of database i
 ## Data entities
 
 
-1. Queue
+1. VisitorQueue
 
 ### Queue
 For simplicity, we just have one entity that will store registered customers at the kiosk.
