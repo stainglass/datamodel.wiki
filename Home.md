@@ -5,15 +5,21 @@ As always data model is key to storing any application. The choice of database i
 ## Data entities
 
 
-1. RegisterQueue
+1. Queue
 
 ### Queue
 For simplicity, we just have one entity that will store registered customers at the kiosk.
 
- 
-`{`
-  `id:ae23cd`
-  `timestamp:23123123`
-  `visitor:john`
-  `visitor_number:2`
-`}`
+{
+  "id":"d1s232"
+  "visitors" : [
+       {
+         "timestamp" : "2312343322"
+         "name" : "john"
+       },
+      {
+         "timestamp" : "2312344656"
+         "name" : "joe"
+       }
+  ]
+}
