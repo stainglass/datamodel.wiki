@@ -1,6 +1,6 @@
 # Data Model
 
-As always data model is key to storing any application. The choice of database can be DynamoDB or MongoDB, mainly because the data entities are limited and performance requirement is high.
+As always data model is key to storing any application. The choice of database is MongoDB, mainly because the data entities are limited and performance requirement is high.
 
 ## Data Collections
 
